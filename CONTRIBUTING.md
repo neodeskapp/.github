@@ -55,7 +55,7 @@ Read the whole diff before you open the pull request, and run the checks
 from [Tests and checks](https://docs.neode.sk/development/tests-and-checks/)
 on it.
 
-## Desktop client
+## NeoDesk Desktop and NeoDesk Companion
 
 [docs/BUILD_DESKTOP.md](https://github.com/neodeskapp/neodesk-client/blob/main/docs/BUILD_DESKTOP.md)
 in neodesk-client has the full build steps for Windows x64 and Linux x64,
@@ -79,7 +79,7 @@ cd flutter && flutter test && flutter analyze
 - Icons come from Material Symbols through `NdIcons`. To add one, add its
   line to `flutter/tool/nd_symbols.txt` and run
   `python3 tool/build_symbols.py` in `flutter/`.
-- The client is built on RustDesk: keep its copyright and license notices
+- The apps are built on RustDesk: keep its copyright and license notices
   in the files you change.
 
 ## Pull request rules
