@@ -10,7 +10,7 @@ Discussions. Report it privately:
 
 - Server, web console, installers and Docker images:
   <https://github.com/neodeskapp/neodesk/security/advisories/new>
-- Desktop client:
+- NeoDesk Desktop and NeoDesk Companion:
   <https://github.com/neodeskapp/neodesk-client/security/advisories/new>
 - Anything else, or if you prefer mail: security@neode.sk
 
@@ -18,9 +18,9 @@ Please include, where you can:
 
 - What the problem is and what an attacker gains.
 - How to reproduce it: a proof of concept, a request and its answer, the
-  steps in the client, or a test case.
+  steps in the app, or a test case.
 - The affected version or commit, the operating system, and how NeoDesk
-  was installed (Docker, the Linux or Windows installer, the client's
+  was installed (Docker, the Linux or Windows installer, the app's
   installer or MSI, a package, a build from source).
 - Logs, screenshots or traffic captures, with sensitive data removed.
 - Whether the problem is also in RustDesk, if you know.
@@ -58,14 +58,16 @@ In scope:
   MeshCentral compatibility layer, the database code, the release
   signature checks and the command-line tools), the web console with its
   server code in `neodesk-server/console/` and the web app in `web-ui/`
-  including the browser remote desktop viewer, the installers and compose
-  files in `install/`, the Docker images in `docker/`, the CDAP SDKs in
-  `sdks/`, the reference bridges in `bridges/`, the RDP and VNC gateway
-  files in `remote-gateway/`, and the release workflows.
-- [neodesk-client](https://github.com/neodeskapp/neodesk-client): the
-  desktop client (the Rust code in `src/` and `libs/`, the Flutter app in
-  `flutter/`), its installers and packages, and the release workflows.
-- [hbb_common](https://github.com/neodeskapp/hbb_common), the client's
+  including NeoDesk Viewer, the remote desktop in the browser, the
+  installers and compose files in `install/`, the Docker images in
+  `docker/`, the CDAP SDKs in `sdks/`, the reference bridges in
+  `bridges/`, the RDP and VNC gateway files in `remote-gateway/`, and the
+  release workflows.
+- [neodesk-client](https://github.com/neodeskapp/neodesk-client): NeoDesk
+  Desktop and NeoDesk Companion (the Rust code in `src/` and `libs/`, the
+  Flutter app in `flutter/`), their installers and packages, and the release
+  workflows.
+- [hbb_common](https://github.com/neodeskapp/hbb_common), the apps'
   shared Rust library.
 - [website](https://github.com/neodeskapp/website): neode.sk and the docs.
 

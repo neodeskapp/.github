@@ -10,7 +10,7 @@ neodeskapp repository that has none of its own.
   has its own file of the same kind.
 
 The hero and the console graphic are copies of `docs/assets/readme/` in
-[neodesk](https://github.com/neodeskapp/neodesk), and the client screenshot
-is `screen-home-*.png` from
+[neodesk](https://github.com/neodeskapp/neodesk), and the screenshot of
+NeoDesk Desktop is `screen-home-*.png` from
 [neodesk-client](https://github.com/neodeskapp/neodesk-client). Copy them
 again when those change.
