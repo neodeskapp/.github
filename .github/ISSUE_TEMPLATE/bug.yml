@@ -1,0 +1,70 @@
+name: Bug report
+description: Something in the server, the web console or one of the apps doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problems don't go here: report them privately as the [security policy](https://github.com/neodeskapp/.github/blob/main/SECURITY.md) describes.
+        If the same problem happens with RustDesk's own server, it belongs to [RustDesk](https://github.com/rustdesk/rustdesk).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. In the console, open ...
+        2. Click ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where it happens
+      multiple: true
+      options:
+        - Server (ID, relay, API)
+        - Web console
+        - Installer or update
+        - NeoDesk Desktop
+        - NeoDesk Companion
+        - NeoDesk Headless
+        - NeoDesk Viewer (remote session in the browser)
+        - Stock RustDesk client against NeoDesk
+        - Website or documentation
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Server version and install
+      description: The version, how it is installed (Docker, Linux installer, Windows installer) and the database (SQLite or PostgreSQL).
+      placeholder: 3.7.0-rc.1, Docker, SQLite
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App version and operating system
+      description: For problems with an app or a remote session, for both ends if you know them.
+      placeholder: NeoDesk Desktop 1.6.0-rc.1 on Windows 11, to NeoDesk Companion 0.0.14 on macOS 15
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: For problems in the web console or NeoDesk Viewer.
+      placeholder: Firefox 145 on Ubuntu 24.04
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and errors
+      description: |
+        Server log lines from the time of the problem (`docker compose logs neodesk`, `journalctl -u neodesk-server`, or `C:\NeoDesk\logs\server.log` on Windows), the app's log, and errors from the browser console (F12, then the Console tab). Remove passwords, keys and tokens first.
+      render: text

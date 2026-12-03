@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or help with your setup
+    url: https://discord.gg/nwERSawufr
+    about: Ask on the NeoDesk Discord. GitHub Discussions works too.
+  - name: Documentation
+    url: https://docs.neode.sk/operations/troubleshooting/
+    about: Install guides and troubleshooting by symptom.
+  - name: Security problem
+    url: https://github.com/neodeskapp/.github/blob/main/SECURITY.md
+    about: Report it privately as the security policy describes, not in an issue.
