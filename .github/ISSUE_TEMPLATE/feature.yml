@@ -1,0 +1,21 @@
+name: Feature request
+description: Something NeoDesk doesn't do yet.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to do
+      description: The task you can't do today, or that takes too many steps. Say who does it (an admin, a support operator, the person at the remote computer).
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
+      description: Your idea of the feature, if you have one. A sketch or a screenshot from another tool helps.
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today instead
+      description: A workaround, another tool, or nothing.
