@@ -112,10 +112,30 @@ feat: move a database between SQLite and PostgreSQL with neodesk-server migrate
 - Most commits need a subject only. A large change gets a body in plain prose
   that explains why.
 
+## Contributor License Agreement
+
+Before a pull request can be merged, every author of its commits signs the
+[Contributor License Agreement](https://github.com/neodeskapp/cla/blob/main/CLA.md).
+A bot asks for it on your first pull request. You sign by posting this
+comment there:
+
+```text
+I have read the CLA Document and I hereby sign the CLA
+```
+
+One signature covers every neodeskapp repository and all your later pull
+requests.
+
+You keep the copyright in your contribution, and it is published under the
+AGPL-3.0 like everything else here. The agreement also lets the company
+behind the projects license it under other terms, which selling license keys
+for enterprise features and commercial licenses needs. The code of those
+features is public under the AGPL-3.0 too; see
+[NOTICE.md](https://github.com/neodeskapp/neodesk/blob/main/NOTICE.md#enterprise-features-and-license-keys).
+
 ## License
 
-Everything here is under the AGPL-3.0. Who keeps the copyright in a
-contribution, and how outside work is credited, is in
+Everything here is under the AGPL-3.0. How outside work is credited is in
 [Contributor licensing](https://docs.neode.sk/development/contributing/#contributor-licensing).
 
 Everyone who takes part follows the [code of conduct](CODE_OF_CONDUCT.md).
